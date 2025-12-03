@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>5K Loterias</title>
+    <meta name="description" content="Sua sorte está aqui na 5K Loterias. Confira resultados e faça seu bolão." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                dark: '#020617', // Slate 950
+                blue: '#1e40af', // Blue 800
+                orange: '#f97316', // Orange 500
+                accent: '#38bdf8', // Sky 400
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            animation: {
+              'float': 'float 20s infinite linear',
+              'shimmer': 'shimmer 2s linear infinite',
+              'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            },
+            keyframes: {
+              float: {
+                '0%': { transform: 'translateY(100vh) rotate(0deg)', opacity: '0' },
+                '10%': { opacity: '0.3' },
+                '90%': { opacity: '0.3' },
+                '100%': { transform: 'translateY(-100px) rotate(360deg)', opacity: '0' },
+              },
+              shimmer: {
+                '0%': { backgroundPosition: '-1000px 0' },
+                '100%': { backgroundPosition: '1000px 0' }
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #020617;
+        color: #f8fafc;
+        /* Global elegant gradient background */
+        background-image: 
+          radial-gradient(circle at 15% 0%, rgba(30, 64, 175, 0.15) 0%, transparent 40%),
+          radial-gradient(circle at 85% 100%, rgba(249, 115, 22, 0.1) 0%, transparent 40%);
+        background-attachment: fixed;
+        overflow-x: hidden;
+      }
+      
+      .glass-panel {
+        background: rgba(15, 23, 42, 0.6);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      .glass-card {
+        background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+      }
+
+      .text-shimmer {
+        background: linear-gradient(to right, #f8fafc 20%, #f97316 30%, #f97316 70%, #f8fafc 80%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        background-size: 500% auto;
+        animation: textShimmer 5s ease-in-out infinite alternate;
+      }
+
+      @keyframes textShimmer {
+        0% { background-position: 0% 50%; }
+        100% { background-position: 100% 50%; }
+      }
+      
+      /* Smooth scrolling */
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.10.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
